@@ -489,7 +489,7 @@ export async function createWorld({ canvas, products, mobile, reduced, onLabels 
         m.rotation.set(0, th, 0);
         const s = (0.62 + front * front * 0.5) * rg;
         m.scale.setScalar(Math.max(0.001, s));
-        m.material.color.setScalar(0.28 + front * front * 0.72);
+        m.material.color.setScalar(0.5 + front * front * 0.5);
         m.material.opacity = rg;
         m.renderOrder = Math.round(front * 10);
       });
