@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mentions légales & Confidentialité — TIOF</title>
+<meta name="description" content="Mentions légales, politique de confidentialité et conditions d'utilisation du site TIOF."/>
+<meta name="theme-color" content="#0A0E1A"/>
+<meta name="robots" content="index, follow"/>
+<link rel="icon" href="favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,600,700,900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --navy:#0D2F6E; --pink:#E83D7A; --cyan:#00B0BA; --gold:#E8A317;
+    --bg:#0A0E1A; --bg2:#0F1426; --ink:#E7E9EF; --mute:rgba(231,233,239,.62);
+    --line:rgba(255,255,255,.10);
+    --display:"Satoshi","Inter",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+    --serif:"Instrument Serif",Georgia,serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;}
+  a{color:var(--pink);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .ml-header{
+    position:sticky;top:0;z-index:10;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px clamp(20px,5vw,80px);
+    background:rgba(10,14,26,.82);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .ml-header img{height:34px;border-radius:6px;}
+  .ml-back{
+    font-size:14px;font-weight:500;color:var(--ink);
+    display:inline-flex;align-items:center;gap:8px;
+    padding:9px 16px;border:1px solid var(--line);border-radius:999px;
+    transition:background .2s;
+  }
+  .ml-back:hover{background:rgba(255,255,255,.08);text-decoration:none;}
+  .ml-hero{
+    padding:clamp(56px,9vw,110px) clamp(20px,5vw,80px) clamp(28px,4vw,48px);
+    max-width:880px;margin:0 auto;
+  }
+  .ml-hero .tag{
+    font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.22em;color:var(--pink);
+  }
+  .ml-hero h1{
+    font-family:var(--display);font-weight:700;letter-spacing:-.04em;line-height:1;
+    font-size:clamp(40px,6.5vw,76px);margin:14px 0 10px;
+  }
+  .ml-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--cyan);}
+  .ml-hero p{color:var(--mute);max-width:560px;}
+  .ml-toc{
+    display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;
+  }
+  .ml-toc a{
+    font-size:13px;font-weight:500;color:var(--ink);
+    padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);
+  }
+  .ml-toc a:hover{background:rgba(255,255,255,.08);text-decoration:none;border-color:var(--pink);}
+  main{max-width:880px;margin:0 auto;padding:0 clamp(20px,5vw,80px) clamp(60px,9vw,120px);}
+  section{padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:90px;}
+  section h2{
+    font-family:var(--display);font-weight:700;letter-spacing:-.03em;
+    font-size:clamp(26px,3.4vw,40px);margin:0 0 18px;
+  }
+  section h2 .num{color:var(--pink);font-size:.62em;vertical-align:middle;margin-right:12px;}
+  h3{font-size:17px;font-weight:600;margin:26px 0 8px;color:#fff;}
+  p,li{color:var(--mute);}
+  strong{color:var(--ink);}
+  ul{padding-left:20px;}
+  li{margin:6px 0;}
+  .ml-card{
+    background:var(--bg2);border:1px solid var(--line);border-radius:16px;
+    padding:20px 24px;margin:18px 0;
+  }
+  .ml-card p{margin:6px 0;}
+  .updated{font-size:13px;color:rgba(231,233,239,.45);margin-top:8px;}
+  footer{
+    border-top:1px solid var(--line);padding:28px clamp(20px,5vw,80px);
+    text-align:center;color:rgba(231,233,239,.45);font-size:13px;
+  }
+  .placeholder{color:var(--gold);}
+</style>
+</head>
+<body>
+
+<header class="ml-header">
+  <a href="index.html" aria-label="Accueil TIOF"><img src="images/logo.webp" alt="Logo TIOF"/></a>
+  <a class="ml-back" href="index.html">← Retour au site</a>
+</header>
+
+<div class="ml-hero">
+  <span class="tag">Informations légales</span>
+  <h1>Mentions légales &amp; <em>confidentialité</em></h1>
+  <p>Transparence sur l'éditeur du site, l'utilisation de vos données et les conditions d'utilisation.</p>
+  <nav class="ml-toc">
+    <a href="#mentions">Mentions légales</a>
+    <a href="#confidentialite">Confidentialité</a>
+    <a href="#cookies">Cookies</a>
+    <a href="#cgu">Conditions d'utilisation</a>
+    <a href="#concours">Règlement concours</a>
+  </nav>
+</div>
+
+<main>
+
+  <section id="mentions">
+    <h2><span class="num">01</span>Mentions légales</h2>
+    <div class="ml-card">
+      <p><strong>Éditeur du site :</strong> THPI — Tiof Hygienic Paper Industry</p>
+      <p><strong>Marque :</strong> TIOF</p>
+      <p><strong>Adresse :</strong> Yaoundé — Montée Anne Rouge, Cameroun</p>
+      <p><strong>Téléphone / WhatsApp :</strong> <a href="tel:+237691899959">+237 6 91 89 99 59</a></p>
+      <p><strong>Email :</strong> <a href="mailto:contact@tiof.cm">contact@tiof.cm</a></p>
+    </div>
+    <h3>Hébergement</h3>
+    <h3>Propriété intellectuelle</h3>
+    <p>L'ensemble des contenus de ce site (textes, visuels, logo, photographies, code) est la propriété de THPI / TIOF, sauf mention contraire. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.</p>
+  </section>
+
+  <section id="confidentialite">
+    <h2><span class="num">02</span>Politique de confidentialité</h2>
+    <p>TIOF accorde une grande importance à la protection de vos données personnelles. Cette politique explique quelles informations nous recueillons et comment nous les utilisons.</p>
+
+    <h3>Données collectées</h3>
+    <p>Nous collectons uniquement les informations que vous nous transmettez volontairement via :</p>
+    <ul>
+      <li><strong>Le formulaire de contact</strong> : prénom, nom, adresse email, objet et contenu de votre message.</li>
+      <li><strong>Le formulaire de concours</strong> : prénom, nom, numéro WhatsApp, adresse email (facultative) et réponse à la question.</li>
+    </ul>
+    <p>Ces informations sont transmises à notre équipe <strong>via WhatsApp</strong> (au +237 6 91 89 99 59) au moment où vous validez le formulaire. Aucune donnée n'est stockée automatiquement sur ce site.</p>
+
+    <h3>Utilisation des données</h3>
+    <ul>
+      <li>Répondre à vos demandes et vous accompagner.</li>
+      <li>Gérer votre participation aux jeux-concours et vous contacter en cas de gain.</li>
+      <li>Vous informer, avec votre accord, de nos actualités et offres.</li>
+    </ul>
+
+    <h3>Partage des données</h3>
+    <p>Vos données ne sont <strong>ni vendues, ni louées, ni partagées</strong> avec des tiers à des fins commerciales. Elles peuvent transiter par les services de messagerie que vous utilisez pour nous contacter (ex. WhatsApp / Meta), soumis à leurs propres conditions.</p>
+
+    <h3>Conservation</h3>
+    <p>Vos données sont conservées le temps nécessaire au traitement de votre demande ou à la durée du concours concerné, puis supprimées.</p>
+
+    <h3>Vos droits</h3>
+    <p>Vous pouvez à tout moment demander l'accès, la rectification ou la suppression de vos données en nous écrivant à <a href="mailto:contact@tiof.cm">contact@tiof.cm</a> ou via WhatsApp.</p>
+  </section>
+
+  <section id="cookies">
+    <h2><span class="num">03</span>Cookies</h2>
+    <p>Ce site n'utilise <strong>pas de cookies publicitaires ni de traceurs tiers</strong>. Seul un stockage technique local de votre navigateur peut être utilisé pour mémoriser de petites préférences d'affichage. Aucune donnée personnelle n'est collectée à des fins de suivi.</p>
+  </section>
+
+  <section id="cgu">
+    <h2><span class="num">04</span>Conditions d'utilisation</h2>
+    <p>En accédant à ce site, vous acceptez les présentes conditions.</p>
+    <h3>Objet du site</h3>
+    <p>Ce site présente la marque TIOF, sa gamme de produits, son histoire et ses partenaires. Il a une vocation informative et ne constitue pas une boutique en ligne.</p>
+    <h3>Disponibilité</h3>
+    <p>Nous nous efforçons d'assurer l'accessibilité du site, sans garantie d'absence d'interruption. Les informations (gamme, points de vente, concours) peuvent évoluer sans préavis.</p>
+    <h3>Responsabilité</h3>
+    <p>TIOF ne saurait être tenue responsable d'un usage inapproprié de ses produits non conforme aux indications figurant sur les emballages, ni des contenus de sites tiers accessibles via des liens externes.</p>
+  </section>
+
+  <section id="concours">
+    <h2><span class="num">05</span>Règlement des jeux-concours</h2>
+    <ul>
+      <li><strong>Participation gratuite</strong>, ouverte à toute personne résidant au Cameroun, âgée de 18 ans et plus.</li>
+      <li>Une seule participation par personne et par concours.</li>
+      <li>Le tirage au sort est effectué parmi les participants ayant répondu correctement à la question.</li>
+      <li>Les gagnants sont contactés via le numéro WhatsApp fourni et annoncés sur les réseaux sociaux officiels TIOF.</li>
+      <li>Les lots ne sont ni échangeables ni convertibles en espèces.</li>
+      <li>La participation implique l'acceptation pleine et entière du présent règlement.</li>
+    </ul>
+    <p class="updated">Dernière mise à jour : juin 2026.</p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 TIOF · Une marque THPI · <a href="index.html">Retour à l'accueil</a>
+</footer>
+
+</body>
+</html>
