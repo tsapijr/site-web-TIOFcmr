@@ -20,8 +20,15 @@ les décisions prises par Claude sont marquées « décision ».
 6. **Registre.** Immersif industriel, dans la DA existante.
 7. **Structure.** « Un seul monde ».
 8. **Assets.** Le site actuel : photos produits, équipes, ambassadrices, usine, logo, vidéo d'usine de 14 s.
-   Aucun asset généré : les vraies photos TIOF sont plus fortes. (Runway : vidéo bloquée par le plan ;
-   connecteur Higgsfield en lecture seule.)
+   Générés avec Higgsfield : l'image clé du rouleau (Seedream, affiche et image de partage), la texture
+   de l'étiquette et la texture gaufrée du papier (Nano Banana 3, pour le rouleau 3D), et le plan vidéo
+   de 5 s (Seedance 2.5, généré par TIOF dans l'interface Higgsfield) : le film se retire, le rouleau
+   se déroule puis s'ouvre en couches. Ce plan est découpé en 121 images (`film/`) que le défilement
+   fait avancer. Source : `docs/ref/higgsfield-roll-seedance.mp4`.
+
+   Le rouleau ouvert (le pic) vient donc du film, avec les étiquettes posées sur l'image ; le rouleau
+   3D Three.js prend le relais à partir de l'usine (lignes de rouleaux, histoire, anneau des produits,
+   retour à l'emballage au contact).
 
 ## Grammaire
 

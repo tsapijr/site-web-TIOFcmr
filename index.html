@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TIOF · Papier et hygiène fabriqués au Cameroun</title>
+<meta name="claude:search" content="TIOF THPI papier hygiénique Cameroun site vitrine rouleau 3D produits d'hygiène">
+<meta name="description" content="TIOF, la marque de THPI (Tiof Hygienic Paper Industry), fabrique au Cameroun le papier hygiénique, les mouchoirs, les couches et les soins de toute la famille.">
+<meta name="theme-color" content="#060b1d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TIOF · Rien ne vous arrête.">
+<meta property="og:description" content="Papier, mouchoirs, couches, soins féminins : les produits d'hygiène de toute la famille, fabriqués au Cameroun.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="film/f001.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#contact" data-go="contact">Aller au contact</a>
+
+<!-- The world: one fixed stage. Film first, live 3D above it, grain on top. -->
+<div class="world" aria-hidden="true">
+  <canvas id="film"></canvas>
+  <img class="poster" src="images/roll-hero.webp" alt="">
+  <canvas id="stage"></canvas>
+  <div class="grain"></div>
+</div>
+
+<header class="top">
+  <a class="brand" href="#rouleau" data-go="rouleau" aria-label="TIOF, retour au début">
+    <img src="images/logo-tiof.png" alt="TIOF" width="557" height="297">
+  </a>
+  <nav class="top-links" aria-label="Raccourcis">
+    <button type="button" class="link" data-open="produits">La gamme</button>
+    <a class="btn btn-pink btn-sm" href="#contact" data-go="contact">Nous contacter</a>
+  </nav>
+</header>
+
+<main class="copy">
+
+  <section class="win w-hero" id="rouleau" data-win="0,0.95" aria-labelledby="h-hero">
+    <p class="eyebrow">Tiof Hygienic Paper Industry · Cameroun</p>
+    <h1 id="h-hero">Rien ne vous <em>arrête.</em></h1>
+    <p class="lead">Papier, mouchoirs, couches, soins féminins : TIOF fabrique au Cameroun les produits d'hygiène de toute la famille. Et tout commence par un rouleau.</p>
+    <div class="actions">
+      <a class="btn btn-pink" href="#contact" data-go="contact">Nous contacter</a>
+      <button type="button" class="btn btn-glass" data-open="produits">Voir la gamme</button>
+    </div>
+  </section>
+
+  <section class="win w-open" id="ouverture" data-win="1.0,2.05" aria-labelledby="h-open">
+    <h2 id="h-open">Ouvrons-le.</h2>
+    <p>Le TIOF Popular, notre papier hygiénique Ultra Doux Premium. Le plus vendu de la gamme. Voyons ce qu'il a dans le ventre.</p>
+  </section>
+
+  <section class="win w-peak" id="couches" data-win="2.85,4.7" aria-labelledby="h-peak">
+    <h2 id="h-peak">Deux plis. <em>Zéro compromis.</em></h2>
+    <p>Chaque feuille superpose deux voiles de pure cellulose : l'un gaufré pour la douceur, l'autre pour la résistance. Sans colorant ni parfum agressif.</p>
+  </section>
+
+  <section class="win w-usine" id="usine" data-win="5.05,6.2" aria-labelledby="h-usine">
+    <div class="usine-head">
+      <h2 id="h-usine">Fabriqué ici, <em>chaque jour.</em></h2>
+      <p>Dans notre usine, des équipes camerounaises transforment la cellulose en produits finis. Pour que la qualité ne vienne plus de loin.</p>
+      <figure class="usine-film">
+        <video id="usine-vid" muted loop playsinline preload="none" poster="images/usine-poster.webp">
+          <source src="images/usine.mp4" type="video/mp4">
+        </video>
+        <figcaption>Notre ligne de production</figcaption>
+      </figure>
+    </div>
+    <dl class="figures">
+      <div><dt>3 T</dt><dd>Capacité de production journalière</dd></div>
+      <div><dt>100+</dt><dd>Emplois directs créés au Cameroun</dd></div>
+      <div><dt>5</dt><dd>Régions couvertes</dd></div>
+      <div><dt>80 %</dt><dd>Production locale camerounaise</dd></div>
+    </dl>
+  </section>
+
+  <section class="win w-story" id="histoire" data-win="6.45,7.55" aria-labelledby="h-story">
+    <h2 id="h-story">Une conviction <em>de père.</em></h2>
+    <p>Tout a commencé par un homme qui refusait de choisir entre qualité et prix pour les siens. André Tsapi voulait offrir à sa famille ce qu'il y a de meilleur, et cette ambition allait dépasser les murs de sa maison.</p>
+    <p>De cette exigence est née THPI, Tiof Hygienic Paper Industry : une industrie camerounaise dédiée à la fabrication locale de produits d'hygiène d'excellence. TIOF en est la marque.</p>
+    <blockquote>
+      <p>« Je voulais que ma famille ait <em>le meilleur</em>, sans compromis. Tiof, c'est cette conviction étendue à toutes les familles camerounaises. »</p>
+      <footer>André Tsapi, fondateur de THPI</footer>
+    </blockquote>
+  </section>
+
+  <section class="win w-range" id="gamme" data-win="7.72,9.5" aria-labelledby="h-range">
+    <h2 id="h-range">Toute la famille, <em>du matin au soir.</em></h2>
+    <div class="g-current">
+      <p class="g-meta"><span id="g-cat">Papier</span><span id="g-count">1 sur 12</span></p>
+      <p class="g-name" id="g-name">Papier hygiénique</p>
+      <p class="g-desc" id="g-desc"></p>
+    </div>
+    <button type="button" class="btn btn-pink" data-open="produits">Voir les 12 produits</button>
+  </section>
+
+  <section class="win w-values" id="engagements" data-win="9.7,10.85" aria-labelledby="h-values">
+    <h2 id="h-values">Ce qui nous <em>engage.</em></h2>
+    <ul class="values">
+      <li><img src="images/valeur-ecoresponsable.webp" alt="" loading="lazy" decoding="async"><div><h3>Écoresponsable</h3><p>Fabriqué localement au Cameroun, avec des emballages de plus en plus responsables.</p></div></li>
+      <li><img src="images/valeur-sante-femmes.webp" alt="" loading="lazy" decoding="async"><div><h3>Santé des femmes</h3><p>Aux côtés des femmes contre le cancer du sein et le cancer du col de l'utérus.</p></div></li>
+      <li><img src="images/valeur-innovation.webp" alt="" loading="lazy" decoding="async"><div><h3>Innovation continue</h3><p>Des formules et des procédés améliorés à l'écoute de vos besoins.</p></div></li>
+      <li><img src="images/valeur-accessibilite.webp" alt="" loading="lazy" decoding="async"><div><h3>Accessibilité pour tous</h3><p>Plus de 30 points de vente dans 7 villes : la qualité ne doit pas être un privilège.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="win w-trust" id="confiance" data-win="10.95,11.95" aria-labelledby="h-trust">
+    <p class="eyebrow">Partenaires et avis</p>
+    <h2 id="h-trust">Ils nous font <em>confiance.</em></h2>
+    <div class="partners">
+      <div class="partner"><span class="partner-mark">FECAFOOT</span><p>Partenaire officiel de la Fédération Camerounaise de Football.</p></div>
+      <div class="partner"><img src="images/logo-apme.webp" alt="APME" width="48" height="48" loading="lazy"><p>Agréé par l'Agence de Promotion des Petites et Moyennes Entreprises.</p></div>
+    </div>
+    <ul class="quotes">
+      <li><p>« Le papier hygiénique Premium est devenu indispensable à la maison. Doux comme du coton et résistant. »</p><span>Marie-Claire, Yaoundé</span></li>
+      <li><p>« Les couches Tiof, c'est devenu un réflexe. Bébé dort toute la nuit sans fuite. »</p><span>Fadimatou, maman, Douala</span></li>
+      <li><p>« On vend du Tiof depuis le premier jour. Les clients reviennent, c'est le meilleur signe. »</p><span>Pauline M., commerçante, Batouri</span></li>
+    </ul>
+  </section>
+
+  <section class="win w-contact" id="contact" data-win="12.2,12.9" aria-labelledby="h-contact">
+    <h2 id="h-contact">Parlons de <em>votre projet.</em></h2>
+    <p>Distributeur, revendeur ou client fidèle : notre équipe vous répond et vous accompagne.</p>
+    <div class="actions">
+      <a class="btn btn-pink" href="https://wa.me/237691899959" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <button type="button" class="btn btn-glass" data-open="message">Préparer un message</button>
+    </div>
+    <ul class="details">
+      <li><span>WhatsApp</span><a href="https://wa.me/237691899959" target="_blank" rel="noopener">+237 6 91 89 99 59</a></li>
+      <li><span>Email</span><a href="mailto:contact@tiof.cm">contact@tiof.cm</a></li>
+      <li><span>Adresse</span>Yaoundé, Montée Anne Rouge</li>
+    </ul>
+    <footer class="foot">
+      <p>© 2026 TIOF · Une marque THPI</p>
+      <p><a href="mentions-legales.html">Mentions légales</a></p>
+    </footer>
+  </section>
+
+  <!-- Labels for the opened roll, pinned to the film. -->
+  <div class="labels" aria-hidden="true">
+    <div class="lbl" data-anchor="pli1"><span>Pli 1 · gaufré, pour la douceur</span></div>
+    <div class="lbl" data-anchor="pli2"><span>Pli 2 · pour la résistance</span></div>
+    <div class="lbl" data-anchor="mandrin"><span>Mandrin carton</span></div>
+    <div class="lbl" data-anchor="couches"><span>100 % cellulose pure</span></div>
+    <div class="lbl" data-anchor="cellulose"><span>Sans colorant ni parfum agressif</span></div>
+  </div>
+</main>
+
+<div id="track" aria-hidden="true"></div>
+
+<nav class="route" id="route" aria-label="Parcours du site">
+  <p class="route-now" aria-hidden="true"></p>
+  <div class="route-line" aria-hidden="true"><span class="route-fill"></span></div>
+  <ol class="route-stops"></ol>
+</nav>
+
+<dialog id="produits" class="sheet" aria-labelledby="h-prod">
+  <div class="sheet-head">
+    <h2 id="h-prod">La gamme <em>TIOF</em></h2>
+    <button type="button" class="close" data-close aria-label="Fermer">×</button>
+  </div>
+  <p class="sheet-sub">Une seule marque, une gamme complète, pensée et fabriquée au Cameroun.</p>
+  <div class="p-grid"></div>
+  <div class="sheet-foot">
+    <p>Une question, une commande ?</p>
+    <a class="btn btn-pink" href="https://wa.me/237691899959" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+  </div>
+</dialog>
+
+<dialog id="message" class="sheet sheet-sm" aria-labelledby="h-msg">
+  <div class="sheet-head">
+    <h2 id="h-msg">Préparer un message</h2>
+    <button type="button" class="close" data-close aria-label="Fermer">×</button>
+  </div>
+  <p class="sheet-sub">Remplissez, puis envoyez-le sur WhatsApp en un geste.</p>
+  <form id="msg-form" novalidate>
+    <label>Votre nom<input id="f-nom" name="nom" autocomplete="name" required></label>
+    <label>Votre ville<input id="f-ville" name="ville" autocomplete="address-level2"></label>
+    <fieldset>
+      <legend>Vous êtes</legend>
+      <label class="chip"><input id="f-dist" type="radio" name="profil" value="Distributeur"><span>Distributeur</span></label>
+      <label class="chip"><input id="f-rev" type="radio" name="profil" value="Revendeur"><span>Revendeur</span></label>
+      <label class="chip"><input id="f-client" type="radio" name="profil" value="Client"><span>Client</span></label>
+    </fieldset>
+    <label>Votre message<textarea id="f-msg" name="message" rows="4"></textarea></label>
+    <a id="wa-send" class="btn btn-pink" href="https://wa.me/237691899959" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+  </form>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
