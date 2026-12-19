@@ -1,204 +1,1179 @@
 <!DOCTYPE html>
+<!-- ═══════════════════════════════════════════
+     TIOF — Site officiel (redesign premium)
+     "Rien ne vous arrête !"
+═══════════════════════════════════════════ -->
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TIOF · Papier et hygiène fabriqués au Cameroun</title>
-<meta name="claude:search" content="TIOF THPI papier hygiénique Cameroun site vitrine rouleau 3D produits d'hygiène">
-<meta name="description" content="TIOF, la marque de THPI (Tiof Hygienic Paper Industry), fabrique au Cameroun le papier hygiénique, les mouchoirs, les couches et les soins de toute la famille.">
-<meta name="theme-color" content="#060b1d">
-<meta property="og:type" content="website">
-<meta property="og:title" content="TIOF · Rien ne vous arrête.">
-<meta property="og:description" content="Papier, mouchoirs, couches, soins féminins : les produits d'hygiène de toute la famille, fabriqués au Cameroun.">
-<meta property="og:image" content="og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<title>TIOF — Le garant de l'hygiène et de la propreté</title>
+<meta name="claude:search" content="TIOF, papier hygiénique, couches bébé, serviettes hygiéniques, mouchoirs, Cameroun, site vitrine">
+<meta name="description" content="TIOF, marque camerounaise de produits d'hygiène. Couches bébé, serviettes hygiéniques, mouchoirs, papier hygiénique. Rien ne vous arrête !"/>
+<meta name="theme-color" content="#0A0E1A"/>
+<meta name="format-detection" content="telephone=no"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="TIOF"/>
+
+<!-- Favicon / icônes -->
+<link rel="icon" href="favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link rel="manifest" href="site.webmanifest"/>
+
+<!-- Aperçu de partage (WhatsApp, Facebook, X…) — ⚠️ remplacer le domaine après mise en ligne -->
+<link rel="canonical" href="https://www.tiof.cm/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="TIOF"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:title" content="TIOF — Le garant de l'hygiène et de la propreté"/>
+<meta property="og:description" content="Marque 100% camerounaise de produits d'hygiène : couches bébé, serviettes hygiéniques, mouchoirs, papier hygiénique. Rien ne vous arrête !"/>
+<meta property="og:url" content="https://www.tiof.cm/"/>
+<meta property="og:image" content="https://www.tiof.cm/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="La gamme complète de produits TIOF"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="TIOF — Le garant de l'hygiène et de la propreté"/>
+<meta name="twitter:description" content="Marque 100% camerounaise de produits d'hygiène. Rien ne vous arrête !"/>
+<meta name="twitter:image" content="https://www.tiof.cm/og-image.jpg"/>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="film/f001.webp" fetchpriority="high">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preload" as="image" href="images/hero-gamme.webp" fetchpriority="high"/>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,600,700,900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Bowlby+One+SC&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="css/style.css">
-<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+
+<!-- Données structurées (SEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "TIOF",
+  "legalName": "THPI — Tiof Hygienic Paper Industry",
+  "url": "https://www.tiof.cm/",
+  "logo": "https://www.tiof.cm/apple-touch-icon.png",
+  "slogan": "Rien ne vous arrête !",
+  "description": "Marque camerounaise de produits d'hygiène et de propreté.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Yaoundé",
+    "streetAddress": "Montée Anne Rouge",
+    "addressCountry": "CM"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+237691899959",
+    "contactType": "customer service",
+    "areaServed": "CM",
+    "availableLanguage": ["French"]
+  },
+  "sameAs": ["https://wa.me/237691899959"]
+}
+</script>
 </head>
 <body>
-<a class="skip" href="#contact" data-go="contact">Aller au contact</a>
 
-<!-- The world: one fixed stage. Film first, live 3D above it, grain on top. -->
-<div class="world" aria-hidden="true">
-  <canvas id="film"></canvas>
-  <img class="poster" src="images/roll-hero.webp" alt="">
-  <canvas id="stage"></canvas>
-  <div class="grain"></div>
+<!-- Préloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-mark">TIOF</div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
 </div>
 
-<header class="top">
-  <a class="brand" href="#rouleau" data-go="rouleau" aria-label="TIOF, retour au début">
-    <img src="images/logo-tiof.png" alt="TIOF" width="557" height="297">
+<!-- Curseur custom -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ═══ HEADER ═══ -->
+<header id="header" data-comment-anchor="81c6a753e4-header">
+  <a href="#accueil" class="header-brand" aria-label="TIOF accueil">
+    <img class="header-logo" src="images/logo.webp" alt="Logo TIOF"/>
   </a>
-  <nav class="top-links" aria-label="Raccourcis">
-    <button type="button" class="link" data-open="produits">La gamme</button>
-    <a class="btn btn-pink btn-sm" href="#contact" data-go="contact">Nous contacter</a>
+  <nav aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a>
+    <a href="javascript:void(0)" onclick="openProduits()">Produits</a>
+    <a href="#histoire">Notre histoire</a>
+    <a href="#valeurs">Valeurs</a>
+    <a href="#distributeurs" data-comment-anchor="c56635adce-a">Avis</a>
+    <a href="javascript:void(0)" onclick="openConcours()" style="color:var(--gold);font-weight:700;">🏆 Concours</a>
   </nav>
+  <button class="nav-cta" onclick="openContact()">Nous contacter</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
 </header>
 
-<main class="copy">
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#accueil" onclick="closeMenu()">Accueil</a>
+  <a href="javascript:void(0)" onclick="closeMenu(); openProduits();">Produits</a>
+  <a href="#histoire" onclick="closeMenu()">Notre histoire</a>
+  <a href="#valeurs" onclick="closeMenu()">Valeurs</a>
+  <a href="#distributeurs" onclick="closeMenu()">Avis</a>
+  <a href="javascript:void(0)" onclick="closeMenu(); openConcours();" style="color:var(--gold);">🏆 Concours</a>
+  <a class="mob-cta" href="javascript:void(0)" onclick="closeMenu(); openContact();">Nous contacter</a>
+</div>
 
-  <section class="win w-hero" id="rouleau" data-win="0,0.95" aria-labelledby="h-hero">
-    <p class="eyebrow">Tiof Hygienic Paper Industry · Cameroun</p>
-    <h1 id="h-hero">Rien ne vous <em>arrête.</em></h1>
-    <p class="lead">Papier, mouchoirs, couches, soins féminins : TIOF fabrique au Cameroun les produits d'hygiène de toute la famille. Et tout commence par un rouleau.</p>
-    <div class="actions">
-      <a class="btn btn-pink" href="#contact" data-go="contact">Nous contacter</a>
-      <button type="button" class="btn btn-glass" data-open="produits">Voir la gamme</button>
-    </div>
-  </section>
+<!-- ═══ HERO — Geometric entrance ═══ -->
+<section class="hero-geo" id="accueil" style="background-color: rgb(10, 14, 26);">
+  <div class="geo-bg-glow" aria-hidden="true"></div>
 
-  <section class="win w-open" id="ouverture" data-win="1.0,2.05" aria-labelledby="h-open">
-    <h2 id="h-open">Ouvrons-le.</h2>
-    <p>Le TIOF Popular, notre papier hygiénique Ultra Doux Premium. Le plus vendu de la gamme. Voyons ce qu'il a dans le ventre.</p>
-  </section>
-
-  <section class="win w-peak" id="couches" data-win="2.85,4.7" aria-labelledby="h-peak">
-    <h2 id="h-peak">Deux plis. <em>Zéro compromis.</em></h2>
-    <p>Chaque feuille superpose deux voiles de pure cellulose : l'un gaufré pour la douceur, l'autre pour la résistance. Sans colorant ni parfum agressif.</p>
-  </section>
-
-  <section class="win w-usine" id="usine" data-win="5.05,6.2" aria-labelledby="h-usine">
-    <div class="usine-head">
-      <h2 id="h-usine">Fabriqué ici, <em>chaque jour.</em></h2>
-      <p>Dans notre usine, des équipes camerounaises transforment la cellulose en produits finis. Pour que la qualité ne vienne plus de loin.</p>
-      <figure class="usine-film">
-        <video id="usine-vid" muted loop playsinline preload="none" poster="images/usine-poster.webp">
-          <source src="images/usine.mp4" type="video/mp4">
-        </video>
-        <figcaption>Notre ligne de production</figcaption>
-      </figure>
-    </div>
-    <dl class="figures">
-      <div><dt>3 T</dt><dd>Capacité de production journalière</dd></div>
-      <div><dt>100+</dt><dd>Emplois directs créés au Cameroun</dd></div>
-      <div><dt>5</dt><dd>Régions couvertes</dd></div>
-      <div><dt>80 %</dt><dd>Production locale camerounaise</dd></div>
-    </dl>
-  </section>
-
-  <section class="win w-story" id="histoire" data-win="6.45,7.55" aria-labelledby="h-story">
-    <h2 id="h-story">Une conviction <em>de père.</em></h2>
-    <p>Tout a commencé par un homme qui refusait de choisir entre qualité et prix pour les siens. André Tsapi voulait offrir à sa famille ce qu'il y a de meilleur, et cette ambition allait dépasser les murs de sa maison.</p>
-    <p>De cette exigence est née THPI, Tiof Hygienic Paper Industry : une industrie camerounaise dédiée à la fabrication locale de produits d'hygiène d'excellence. TIOF en est la marque.</p>
-    <blockquote>
-      <p>« Je voulais que ma famille ait <em>le meilleur</em>, sans compromis. Tiof, c'est cette conviction étendue à toutes les familles camerounaises. »</p>
-      <footer>André Tsapi, fondateur de THPI</footer>
-    </blockquote>
-  </section>
-
-  <section class="win w-range" id="gamme" data-win="7.72,9.5" aria-labelledby="h-range">
-    <h2 id="h-range">Toute la famille, <em>du matin au soir.</em></h2>
-    <div class="g-current">
-      <p class="g-meta"><span id="g-cat">Papier</span><span id="g-count">1 sur 12</span></p>
-      <p class="g-name" id="g-name">Papier hygiénique</p>
-      <p class="g-desc" id="g-desc"></p>
-    </div>
-    <button type="button" class="btn btn-pink" data-open="produits">Voir les 12 produits</button>
-  </section>
-
-  <section class="win w-values" id="engagements" data-win="9.7,10.85" aria-labelledby="h-values">
-    <h2 id="h-values">Ce qui nous <em>engage.</em></h2>
-    <ul class="values">
-      <li><img src="images/valeur-ecoresponsable.webp" alt="" loading="lazy" decoding="async"><div><h3>Écoresponsable</h3><p>Fabriqué localement au Cameroun, avec des emballages de plus en plus responsables.</p></div></li>
-      <li><img src="images/valeur-sante-femmes.webp" alt="" loading="lazy" decoding="async"><div><h3>Santé des femmes</h3><p>Aux côtés des femmes contre le cancer du sein et le cancer du col de l'utérus.</p></div></li>
-      <li><img src="images/valeur-innovation.webp" alt="" loading="lazy" decoding="async"><div><h3>Innovation continue</h3><p>Des formules et des procédés améliorés à l'écoute de vos besoins.</p></div></li>
-      <li><img src="images/valeur-accessibilite.webp" alt="" loading="lazy" decoding="async"><div><h3>Accessibilité pour tous</h3><p>Plus de 30 points de vente dans 7 villes : la qualité ne doit pas être un privilège.</p></div></li>
-    </ul>
-  </section>
-
-  <section class="win w-trust" id="confiance" data-win="10.95,11.95" aria-labelledby="h-trust">
-    <p class="eyebrow">Partenaires et avis</p>
-    <h2 id="h-trust">Ils nous font <em>confiance.</em></h2>
-    <div class="partners">
-      <div class="partner"><span class="partner-mark">FECAFOOT</span><p>Partenaire officiel de la Fédération Camerounaise de Football.</p></div>
-      <div class="partner"><img src="images/logo-apme.webp" alt="APME" width="48" height="48" loading="lazy"><p>Agréé par l'Agence de Promotion des Petites et Moyennes Entreprises.</p></div>
-    </div>
-    <ul class="quotes">
-      <li><p>« Le papier hygiénique Premium est devenu indispensable à la maison. Doux comme du coton et résistant. »</p><span>Marie-Claire, Yaoundé</span></li>
-      <li><p>« Les couches Tiof, c'est devenu un réflexe. Bébé dort toute la nuit sans fuite. »</p><span>Fadimatou, maman, Douala</span></li>
-      <li><p>« On vend du Tiof depuis le premier jour. Les clients reviennent, c'est le meilleur signe. »</p><span>Pauline M., commerçante, Batouri</span></li>
-    </ul>
-  </section>
-
-  <section class="win w-contact" id="contact" data-win="12.2,12.9" aria-labelledby="h-contact">
-    <h2 id="h-contact">Parlons de <em>votre projet.</em></h2>
-    <p>Distributeur, revendeur ou client fidèle : notre équipe vous répond et vous accompagne.</p>
-    <div class="actions">
-      <a class="btn btn-pink" href="https://wa.me/237691899959" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
-      <button type="button" class="btn btn-glass" data-open="message">Préparer un message</button>
-    </div>
-    <ul class="details">
-      <li><span>WhatsApp</span><a href="https://wa.me/237691899959" target="_blank" rel="noopener">+237 6 91 89 99 59</a></li>
-      <li><span>Email</span><a href="mailto:contact@tiof.cm">contact@tiof.cm</a></li>
-      <li><span>Adresse</span>Yaoundé, Montée Anne Rouge</li>
-    </ul>
-    <footer class="foot">
-      <p>© 2026 TIOF · Une marque THPI</p>
-      <p><a href="mentions-legales.html">Mentions légales</a></p>
-    </footer>
-  </section>
-
-  <!-- Labels for the opened roll, pinned to the film. -->
-  <div class="labels" aria-hidden="true">
-    <div class="lbl" data-anchor="pli1"><span>Pli 1 · gaufré, pour la douceur</span></div>
-    <div class="lbl" data-anchor="pli2"><span>Pli 2 · pour la résistance</span></div>
-    <div class="lbl" data-anchor="mandrin"><span>Mandrin carton</span></div>
-    <div class="lbl" data-anchor="couches"><span>100 % cellulose pure</span></div>
-    <div class="lbl" data-anchor="cellulose"><span>Sans colorant ni parfum agressif</span></div>
+  <!-- Formes flottantes -->
+  <div class="geo-shapes" aria-hidden="true">
+    <span class="geo-shape" style="--rot:12deg;--delay:.3s;--w:620px;--h:140px;--top:18%;--left:-8%;--tint:rgba(232,61,122,.20);"><span class="geo-float"><span class="geo-pill"></span></span></span>
+    <span class="geo-shape" style="--rot:-15deg;--delay:.5s;--w:520px;--h:120px;--top:70%;--right:-6%;--tint:rgba(0,176,186,.22);"><span class="geo-float"><span class="geo-pill"></span></span></span>
+    <span class="geo-shape" style="--rot:-8deg;--delay:.4s;--w:320px;--h:80px;--bottom:8%;--left:6%;--tint:rgba(232,61,122,.16);"><span class="geo-float"><span class="geo-pill"></span></span></span>
+    <span class="geo-shape" style="--rot:20deg;--delay:.6s;--w:220px;--h:60px;--top:10%;--right:18%;--tint:rgba(232,163,23,.22);"><span class="geo-float"><span class="geo-pill"></span></span></span>
+    <span class="geo-shape" style="--rot:-25deg;--delay:.7s;--w:160px;--h:42px;--top:6%;--left:22%;--tint:rgba(0,176,186,.20);"><span class="geo-float"><span class="geo-pill"></span></span></span>
+    <span class="geo-shape" style="--rot:6deg;--delay:.55s;--w:380px;--h:96px;--bottom:24%;--right:14%;--tint:rgba(255,255,255,.05);"><span class="geo-float"><span class="geo-pill"></span></span></span>
   </div>
-</main>
 
-<div id="track" aria-hidden="true"></div>
-
-<nav class="route" id="route" aria-label="Parcours du site">
-  <p class="route-now" aria-hidden="true"></p>
-  <div class="route-line" aria-hidden="true"><span class="route-fill"></span></div>
-  <ol class="route-stops"></ol>
-</nav>
-
-<dialog id="produits" class="sheet" aria-labelledby="h-prod">
-  <div class="sheet-head">
-    <h2 id="h-prod">La gamme <em>TIOF</em></h2>
-    <button type="button" class="close" data-close aria-label="Fermer">×</button>
+  <!-- Contenu -->
+  <div class="geo-content">
+    <div class="geo-badge">
+      <span class="geo-dot"></span>
+      <span>Fierté Camerounaise</span>
+    </div>
+    <h1 class="geo-title">
+      <span class="geo-wordmark-wrap">
+        <span class="geo-wordmark" data-comment-anchor="fb64a8796b-span">TIOF</span>
+      </span>
+      <span class="geo-slogan">Rien ne vous arrête.</span>
+    </h1>
+    <p class="geo-sub">Le garant de l'hygiène et de la propreté. Une gamme complète, 100% camerounaise, pensée pour toute la famille.</p>
+    <div class="geo-btns">
+      <button class="btn btn-pink" onclick="openProduits()">
+        Découvrir la gamme
+        <svg class="arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <button class="btn btn-ghost-light" onclick="document.getElementById('histoire').scrollIntoView({behavior:'smooth'})">Notre histoire</button>
+    </div>
   </div>
-  <p class="sheet-sub">Une seule marque, une gamme complète, pensée et fabriquée au Cameroun.</p>
-  <div class="p-grid"></div>
-  <div class="sheet-foot">
-    <p>Une question, une commande ?</p>
-    <a class="btn btn-pink" href="https://wa.me/237691899959" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
-  </div>
-</dialog>
 
-<dialog id="message" class="sheet sheet-sm" aria-labelledby="h-msg">
-  <div class="sheet-head">
-    <h2 id="h-msg">Préparer un message</h2>
-    <button type="button" class="close" data-close aria-label="Fermer">×</button>
+  <!-- Carte image gamme -->
+  <div class="geo-card geo-card-lg" data-parallax="0.08">
+    <img src="images/hero-gamme.webp" alt="La gamme TIOF" data-comment-anchor="c9ef3c7f25-img" fetchpriority="high" decoding="async"/>
+    <div class="geo-card-shine" aria-hidden="true"></div>
   </div>
-  <p class="sheet-sub">Remplissez, puis envoyez-le sur WhatsApp en un geste.</p>
-  <form id="msg-form" novalidate>
-    <label>Votre nom<input id="f-nom" name="nom" autocomplete="name" required></label>
-    <label>Votre ville<input id="f-ville" name="ville" autocomplete="address-level2"></label>
-    <fieldset>
-      <legend>Vous êtes</legend>
-      <label class="chip"><input id="f-dist" type="radio" name="profil" value="Distributeur"><span>Distributeur</span></label>
-      <label class="chip"><input id="f-rev" type="radio" name="profil" value="Revendeur"><span>Revendeur</span></label>
-      <label class="chip"><input id="f-client" type="radio" name="profil" value="Client"><span>Client</span></label>
-    </fieldset>
-    <label>Votre message<textarea id="f-msg" name="message" rows="4"></textarea></label>
-    <a id="wa-send" class="btn btn-pink" href="https://wa.me/237691899959" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
-  </form>
-</dialog>
 
-<script type="module" src="js/main.js"></script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+  <div class="geo-scroll-hint" aria-hidden="true">
+    <span>Découvrir</span>
+    <span class="geo-scroll-line"></span>
+  </div>
+
+  <div class="geo-fade" aria-hidden="true"></div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<section class="stats">
+  <div class="stat reveal delay-1"><span class="stat-n" data-target="10" data-suffix="+">0<span class="unit">+</span></span><span class="stat-l">Produits phares</span></div>
+  <div class="stat reveal delay-2"><span class="stat-n" data-target="100" data-suffix="%">0<span class="unit">%</span></span><span class="stat-l">Qualité certifiée</span></div>
+  <div class="stat reveal delay-3"><span class="stat-n" data-target="100" data-suffix="%">0<span class="unit">%</span></span><span class="stat-l">Camerounais</span></div>
+  <div class="stat reveal delay-4"><span class="stat-n">Toute</span><span class="stat-l">La famille</span></div>
+</section>
+
+<!-- ═══ ROULEAU — vidéo pilotée par le scroll ═══ -->
+<section class="rouleau" id="rouleau" aria-label="Le rouleau Tiof, couche par couche">
+  <div class="rouleau-track" id="rouleauTrack">
+    <div class="rouleau-sticky">
+      <canvas class="rouleau-canvas" id="rouleauCanvas" aria-hidden="true"></canvas>
+      <img class="rouleau-poster" id="rouleauPoster" src="images/kling/k001.webp" alt="" aria-hidden="true"/>
+      <div class="rouleau-vignette" aria-hidden="true"></div>
+
+      <div class="rouleau-copy">
+        <div class="rouleau-beat is-on" data-from="0" data-to="0.3">
+          <span class="sec-tag on-dark">Ultra Doux Premium</span>
+          <h2 class="rouleau-h2">Le plus vendu <em>de notre gamme.</em></h2>
+          <p class="rouleau-lead">Faites défiler : le rouleau Tiof sort de son emballage et se dévoile, couche par couche.</p>
+        </div>
+        <div class="rouleau-beat" data-from="0.3" data-to="0.62">
+          <span class="sec-tag on-dark">Gaufré, doux comme du coton</span>
+          <h2 class="rouleau-h2">Il se déroule, <em>tout en douceur.</em></h2>
+          <p class="rouleau-lead">Un papier gaufré pour plus de douceur, résistant et économique, un essentiel du quotidien.</p>
+        </div>
+        <div class="rouleau-beat" data-from="0.62" data-to="1.01">
+          <span class="sec-tag on-dark">2 épaisseurs · 100 % cellulose pure</span>
+          <h2 class="rouleau-h2">Deux plis, <em>zéro compromis.</em></h2>
+          <p class="rouleau-lead">Deux épaisseurs ultra-résistantes, sans colorant ni parfum agressif. Pour toute la famille.</p>
+          <button class="btn btn-pink rouleau-cta" type="button" onclick="openProduits()">
+            Voir nos produits
+            <svg class="arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="rouleau-progress" aria-hidden="true"><span id="rouleauBar"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUITS (overlay) — Parallax scroll ═══ -->
+<div class="overlay overlay-prod" id="produitsOverlay">
+  <button class="overlay-close" onclick="closeProduits()" aria-label="Fermer">✕</button>
+
+  <header class="poh">
+    <div class="poh-meta">
+      <span class="poh-tag">Notre gamme</span>
+      <span class="poh-count"><strong id="pohCount">12</strong> produits</span>
+    </div>
+    <h1 class="poh-title">Découvrez<br>nos <em>produits.</em></h1>
+    <div class="poh-filters" id="pohFilters">
+      <button class="poh-filter active" data-cat="all">Tous</button>
+      <button class="poh-filter" data-cat="famille">Famille</button>
+      <button class="poh-filter" data-cat="feminin">Hygiène féminine</button>
+      <button class="poh-filter" data-cat="papier">Papier &amp; mouchoirs</button>
+      <button class="poh-filter" data-cat="entretien">Entretien</button>
+    </div>
+    <div class="poh-hint">Scrollez pour découvrir</div>
+  </header>
+
+  <main class="parallax-prods" id="parallaxProds">
+    <article class="px-prod" data-cat="famille" data-side="left" data-num="1">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">01</span>
+          <span class="px-cat">Famille</span>
+          <h2 class="px-name">Couches bébé</h2>
+          <p class="px-desc">Notre gamme complète de couches Tiof accompagne la croissance de votre enfant. Disponibles en plusieurs formats et tailles, elles s'adaptent parfaitement à l'âge et à la morphologie de bébé pour une protection optimale.</p>
+          <ul class="px-specs">
+          <li>Tailles 1 à 6 selon l'âge et le poids</li>
+          <li>Standard, Jumbo, Mega Pack</li>
+          <li>Absorption ultra-rapide anti-fuite</li>
+          <li>Matière douce et aérée respectueuse de la peau</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/couches.webp" alt="Couches bébé" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="feminin" data-side="right" data-num="2">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">02</span>
+          <span class="px-cat">Hygiène féminine</span>
+          <h2 class="px-name">Belle Tiof</h2>
+          <p class="px-desc">La serviette hygiénique pensée pour la femme africaine active. Ultra-absorbante et discrète, elle vous protège tout au long de la journée.</p>
+          <ul class="px-specs">
+          <li>Lot de 10+5 serviettes</li>
+          <li>Surface douce en coton</li>
+          <li>Absorption rapide et sécurisée</li>
+          <li>Ailettes anti-fuite</li>
+          <li>Parfum délicat aux fleurs</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/belle-tiof.webp" alt="Belle Tiof" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="feminin" data-side="left" data-num="3">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">03</span>
+          <span class="px-cat">Hygiène féminine</span>
+          <h2 class="px-name">Tampons</h2>
+          <p class="px-desc">Les tampons Tiof avec applicateur offrent une insertion facile et un confort 3× supérieur. Conçus pour que vous ne ressentiez rien, liberté totale de mouvement.</p>
+          <ul class="px-specs">
+          <li>Boîte de 20 tampons avec applicateur</li>
+          <li>Insertion facile et indolore</li>
+          <li>3× plus confortable</li>
+          <li>Absorbance régulière et super</li>
+          <li>Emballage individuel hygiénique</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/tampons.webp" alt="Tampons" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="feminin" data-side="right" data-num="4">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">04</span>
+          <span class="px-cat">Hygiène féminine</span>
+          <h2 class="px-name">Belle Tiof Lady Pants</h2>
+          <p class="px-desc">La culotte de protection conçue pour la femme active. Sa technologie 360° anti-fuite et son chip anti-bactérien garantissent une protection totale, même lors des nuits les plus intenses.</p>
+          <ul class="px-specs">
+          <li>Protection 360° contre les fuites</li>
+          <li>Anti-bacterial core chip intégré</li>
+          <li>100% coton, soft & breathable</li>
+          <li>Fit confortable comme une culotte</li>
+          <li>Technologie No-leakage brevetée</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/lady-pants.webp" alt="Belle Tiof Lady Pants" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="papier" data-side="left" data-num="5">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">05</span>
+          <span class="px-cat">Mouchoirs</span>
+          <h2 class="px-name">Mouchoirs de poche</h2>
+          <p class="px-desc">Fabriqués avec un papier ultra doux, idéal pour un usage quotidien. Discrets et pratiques, ils vous accompagnent partout.</p>
+          <ul class="px-specs">
+          <li>Lot de 10 mouchoirs par paquet</li>
+          <li>Papier 2 épaisseurs ultra doux</li>
+          <li>Format compact, tient dans une poche</li>
+          <li>Résistant et absorbant</li>
+          <li>Sans parfum ajouté</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/mouchoirs-poche.webp" alt="Mouchoirs de poche" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="papier" data-side="right" data-num="6">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">06</span>
+          <span class="px-cat">Papier</span>
+          <h2 class="px-name">Papier hygiénique</h2>
+          <p class="px-desc">Ultra Doux Premium, le plus vendu de notre gamme. Doux comme du coton, résistant et économique, un essentiel du quotidien.</p>
+          <ul class="px-specs">
+          <li>2 épaisseurs ultra-résistantes</li>
+          <li>100% cellulose pure</li>
+          <li>Gaufré pour plus de douceur</li>
+          <li>Disponible en rouleau simple et pack</li>
+          <li>Sans colorant ni parfum agressif</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/papier.webp" alt="Papier hygiénique" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="papier" data-side="left" data-num="7">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">07</span>
+          <span class="px-cat">Mouchoirs</span>
+          <h2 class="px-name">Mouchoirs voiture</h2>
+          <p class="px-desc">Spécialement conçus pour rester dans votre habitacle. Format boîte pratique, ils se glissent parfaitement dans la vide-poche.</p>
+          <ul class="px-specs">
+          <li>Boîte spéciale voiture anti-glisse</li>
+          <li>Feuilles 2 épaisseurs résistantes</li>
+          <li>Format compact et discret</li>
+          <li>Distribution feuille à feuille</li>
+          <li>Parfum frais longue durée</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/mouchoirs-voiture.webp" alt="Mouchoirs voiture" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="famille" data-side="right" data-num="8">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">08</span>
+          <span class="px-cat">Famille</span>
+          <h2 class="px-name">Lingettes humides</h2>
+          <p class="px-desc">Enrichies à l'Aloe Vera et à la Vitamine E pour une douceur maximale. Sans alcool, elles nettoient en profondeur la peau et les surfaces du quotidien.</p>
+          <ul class="px-specs">
+          <li>80 lingettes par paquet</li>
+          <li>Sans alcool, Alcohol Free</li>
+          <li>Enrichi Aloe Vera + Vitamine E</li>
+          <li>Texture 3D Pearl ultra douce</li>
+          <li>Boîte refermable, reste humide</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/lingettes.webp" alt="Lingettes humides" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="papier" data-side="left" data-num="9">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">09</span>
+          <span class="px-cat">Cuisine</span>
+          <h2 class="px-name">Essuie-tout</h2>
+          <p class="px-desc">Votre allié en cuisine. Double voile pour une absorption maximale des liquides et un nettoyage efficace de toutes les surfaces.</p>
+          <ul class="px-specs">
+          <li>Double voile haute résistance</li>
+          <li>800 feuilles par rouleau</li>
+          <li>Résistant à l'humidité</li>
+          <li>Idéal cuisine, salle de bain, voiture</li>
+          <li>Perforation régulière pour usage précis</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/essuie-tout.webp" alt="Essuie-tout" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="papier" data-side="right" data-num="10">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">10</span>
+          <span class="px-cat">Table</span>
+          <h2 class="px-name">Serviettes de table</h2>
+          <p class="px-desc">Elles apportent élégance et praticité à vos repas. Format généreux et texture douce pour une expérience agréable à chaque repas.</p>
+          <ul class="px-specs">
+          <li>100 serviettes par paquet</li>
+          <li>Format 33×33cm</li>
+          <li>1 épaisseur souple et absorbante</li>
+          <li>Design élégant avec motif floral</li>
+          <li>Idéales pour repas et réceptions</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/serviettes.webp" alt="Serviettes de table" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="famille" data-side="left" data-num="11">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">11</span>
+          <span class="px-cat">Soin</span>
+          <h2 class="px-name">Facial & Hand Towel</h2>
+          <p class="px-desc">Fabriquées en 100% coton pur, sans produits chimiques. Compressées en pastilles, elles s'expandent instantanément au contact de l'eau.</p>
+          <ul class="px-specs">
+          <li>20 pastilles par sachet</li>
+          <li>100% Coton pur, No chemicals</li>
+          <li>Biodégradable et écologique</li>
+          <li>S'expand au contact de l'eau</li>
+          <li>Idéal voyage, bureau, maison</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/facial-towel.webp" alt="Facial & Hand Towel" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="px-prod" data-cat="entretien" data-side="right" data-num="12">
+      <div class="px-prod-inner">
+        <div class="px-text">
+          <span class="px-num">12</span>
+          <span class="px-cat">Entretien</span>
+          <h2 class="px-name">Détergent en poudre</h2>
+          <p class="px-desc">Élimine les taches tenaces tout en préservant l'éclat de vos vêtements. Sa mousse abondante et son parfum frais garantissent un linge impeccable.</p>
+          <ul class="px-specs">
+          <li>Efficace même à basse température</li>
+          <li>Enlève les taches dès le premier lavage</li>
+          <li>Parfum floral de longue durée</li>
+          <li>Prend soin des fibres de vos vêtements</li>
+          <li>Idéal lavage main et machine</li>
+          </ul>
+        </div>
+        <div class="px-image">
+          <div class="px-image-frame">
+            <img src="images/studio/detergent.webp" alt="Détergent en poudre" loading="lazy" decoding="async"/>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="poh-footer">
+    <p>Une question ? Une commande ?</p>
+    <div class="poh-footer-btns">
+      <button class="btn btn-pink" onclick="closeProduits(); setTimeout(() => openContact(), 250);">Nous contacter</button>
+      <button class="btn btn-outline poh-top" id="pohTop">↑ Retour en haut</button>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══ CAMPAIGN SPLIT ═══ -->
+<!-- ═══ CAMPAIGN — Full-bleed image hero ═══ -->
+<section class="campaign-bg" id="campaign">
+  <img class="cbg-image" src="images/usine-camion.webp" alt="Toute la gamme TIOF" loading="lazy" decoding="async"/>
+  <div class="cbg-overlay" aria-hidden="true"></div>
+
+  <div class="cbg-inner">
+    <div class="cbg-content reveal">
+      <div class="cbg-tag">
+        <span class="cbg-dot"></span>
+        <span>Fierté Camerounaise</span>
+      </div>
+      <h2 class="cbg-title">
+        <span>Toute la gamme</span>
+        <span class="cbg-em">TIOF, réunie pour vous.</span>
+      </h2>
+      <p class="cbg-sub">Une seule marque, une gamme complète. Pensée, fabriquée et distribuée au Cameroun, par des Camerounais, pour les Camerounais. Du matin au soir, chaque produit Tiof s'intègre naturellement dans votre quotidien.</p>
+      <div class="cbg-btns">
+        <button class="btn btn-pink" onclick="openProduits()">
+          Découvrir la gamme
+          <svg class="arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <button class="btn btn-glass" onclick="document.getElementById('histoire').scrollIntoView({behavior:'smooth'})">
+          Notre histoire
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NOTRE HISTOIRE ═══ -->
+<section class="histoire" id="histoire" style="background-color: rgb(10, 14, 26)">
+
+  <!-- Titre en haut de section -->
+  <div class="histoire-header" data-comment-anchor="b459f0625e-div">
+    <div class="hm-meta reveal">
+      <span class="sec-num">—</span>
+      <span class="sec-tag pink">Notre histoire</span>
+    </div>
+    <h2 class="hm-title reveal delay-1">
+      <span>Notre</span>
+      <span class="hm-em">histoire.</span>
+    </h2>
+  </div>
+
+  <!-- 2 colonnes : animation à gauche, récit à droite -->
+  <div class="histoire-body">
+
+    <!-- Gauche : cercle qui apparaît puis image qui s'incruste -->
+    <div class="hm-stage">
+      <div class="hm-circle reveal" aria-hidden="true"></div>
+      <div class="hm-photo reveal delay-2">
+        <img src="images/equipe-terrain.webp" alt="Équipe Tiof sur le terrain" loading="lazy" decoding="async"/>
+      </div>
+    </div>
+
+    <!-- Droite : texte d'histoire + citation -->
+    <div class="hm-story">
+      <p class="reveal">Tout a commencé par une conviction. Un homme, un père, refusant de choisir entre qualité et prix pour les siens. André Tsapi voulait offrir à sa famille ce qu'il y a de meilleur et cette ambition allait dépasser les murs de sa maison.</p>
+      <p class="reveal delay-1">C'est ainsi qu'est née THPI (Tiof Hygienic Paper Industry). Une industrie camerounaise, ancrée à Douala, dédiée à la fabrication locale de produits d'hygiène d'excellence. Pour rendre l'évidence enfin accessible à tous.</p>
+      <p class="reveal delay-2">Au Cameroun, trop de familles devaient renoncer. À la douceur, à la fiabilité, au confort. Les produits venaient de loin, coûtaient cher, et n'étaient pensés ni pour nos vies, ni pour nos peaux, ni pour notre quotidien.</p>
+      <p class="reveal delay-3">TIOF est la réponse de THPI à ce constat. Une marque pensée, fabriquée et distribuée au Cameroun, par des Camerounais, pour les Camerounais avec l'exigence qu'un père réserve aux siens. L'excellence, sans compromis.</p>
+      <p class="reveal delay-4">Aujourd'hui, TIOF vit dans chaque foyer. Du premier geste du matin au dernier soin du soir, à travers une gamme complète qui accompagne toute la famille. Plus de sept villes couvertes, plus de trente points de vente, une fierté nationale qui grandit chaque jour. <em style="font-family:var(--serif);font-style:italic;color:#fff;">Parce qu'aucune famille ne devrait s'arrêter.</em></p>
+
+      <blockquote class="hqb-block reveal delay-5">
+        <span class="hqb-mark" aria-hidden="true">“</span>
+        <p class="hqb-text">Je voulais que ma famille ait <em>le meilleur</em>, sans compromis. Tiof, c'est cette conviction étendue à toutes les familles camerounaises.</p>
+        <footer class="hqb-cite">
+          <span class="hqb-line"></span>
+          André&nbsp;TSAPI · Fondateur de THPI
+        </footer>
+      </blockquote>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ═══ VALEURS (slider auto + manuel) ═══ -->
+<section class="valeurs" id="valeurs" data-comment-anchor="f41ea0305e-section" style="background-color: rgba(10, 4, 26, 0.984)">
+  <div class="sec-head reveal">
+    <div class="sec-meta">
+      <span class="sec-num">—</span>
+      <span class="sec-tag">Nos valeurs</span>
+    </div>
+    <h2>Des valeurs qui<br>nous <em>définissent</em></h2>
+    <p>Quatre engagements concrets, ancrés dans nos actions quotidiennes 
+pour vous, pour le Cameroun, pour la planète.</p>
+  </div>
+
+  <div class="val-slider-wrap">
+    <div class="val-slider" id="valSlider">
+
+      <div class="val-slide active" data-index="0">
+        <div class="val-slide-img" style="background-image:url('images/valeur-ecoresponsable.webp')">
+          <span class="val-number">01</span>
+          <img src="images/valeur-ecoresponsable.webp" alt="Engagement planète TIOF — fabrication locale" loading="lazy" decoding="async"/>
+        </div>
+        <div class="val-slide-body">
+          <span class="val-tag">Engagement planète</span>
+          <h3>Écoresponsable</h3>
+          <p style="color: rgb(229, 232, 238)">TIOF s'engage pour un avenir plus vert. Nos produits sont fabriqués localement au Cameroun, réduisant notre empreinte carbone. Nous intégrons progressivement des emballages responsables et des processus de production respectueux de l'environnement, parce que prendre soin de vous, c'est aussi prendre soin de la planète.</p>
+          <div class="val-features">
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Production locale</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Emballages responsables</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Industrie camerounaise</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="val-slide" data-index="1">
+        <div class="val-slide-img" style="background-image:url('images/valeur-sante-femmes.webp')">
+          <span class="val-number">02</span>
+          <img src="images/valeur-sante-femmes.webp" alt="Engagement santé TIOF — lutte contre le cancer du sein" data-comment-anchor="9b90793361-img" loading="lazy" decoding="async"/>
+        </div>
+        <div class="val-slide-body">
+          <span class="val-tag">Engagement santé</span>
+          <h3>Santé des femmes</h3>
+          <p style="color: rgb(229, 232, 238)">TIOF s'engage aux côtés des femmes dans la lutte contre le cancer du sein et le cancer du col de l'utérus. Nous croyons qu'une marque d'hygiène a le devoir de porter des causes qui sauvent des vies. Sensibiliser, soutenir, agir  sont nos responsabilités.</p>
+          <div class="val-features">
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Cancer du sein</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Cancer du col de l'utérus</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Femmes camerounaises</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="val-slide" data-index="2">
+        <div class="val-slide-img" style="background-image:url('images/valeur-innovation.webp')">
+          <span class="val-number">03</span>
+          <img src="images/valeur-innovation.webp" alt="Engagement progrès TIOF — présence média et sportive" loading="lazy" decoding="async"/>
+        </div>
+        <div class="val-slide-body">
+          <span class="val-tag">Engagement progrès</span>
+          <h3>Innovation continue</h3>
+          <p style="color: rgb(229, 232, 238)">Chez TIOF, l'innovation n'est pas un mot vide, c'est une culture. Nous investissons constamment dans l'amélioration de nos formules, de nos technologies de fabrication et de l'expérience de nos produits. Chaque nouvelle référence naît d'une écoute attentive de vos besoins.</p>
+          <div class="val-features">
+            <div class="val-feature" style="color: rgb(229, 232, 238)">R&amp;D permanente</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Procédés modernes</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Nouvelles gammes</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="val-slide" data-index="3">
+        <div class="val-slide-img" style="background-image:url('images/valeur-accessibilite.webp')">
+          <span class="val-number">04</span>
+          <img src="images/valeur-accessibilite.webp" alt="Engagement social TIOF — accessibilité pour tous" loading="lazy" decoding="async"/>
+        </div>
+        <div class="val-slide-body">
+          <span class="val-tag">Engagement social</span>
+          <h3>Accessibilité pour tous</h3>
+          <p style="color: rgb(195, 200, 214)">La qualité ne doit pas être un privilège. TIOF s'engage à rendre ses produits disponibles et abordables pour toutes les familles camerounaises, des grandes villes aux zones rurales. Notre réseau de distribution en constante expansion est la preuve concrète de cet engagement.</p>
+          <div class="val-features">
+            <div class="val-feature" style="color: rgb(229, 232, 238)">+30 points de vente</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">7 villes couvertes</div>
+            <div class="val-feature" style="color: rgb(229, 232, 238)">Toutes les familles</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="val-controls">
+      <div class="val-dots" id="valDots">
+        <button class="val-dot active" data-index="0" aria-label="Valeur 1"></button>
+        <button class="val-dot" data-index="1" aria-label="Valeur 2"></button>
+        <button class="val-dot" data-index="2" aria-label="Valeur 3"></button>
+        <button class="val-dot" data-index="3" aria-label="Valeur 4"></button>
+      </div>
+      <div class="val-nav">
+        <button class="val-arrow" onclick="valMove(-1)" aria-label="Précédent" data-comment-anchor="00a78e2c8f-button">‹</button>
+        <button class="val-arrow" onclick="valMove(1)" aria-label="Suivant">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VIDÉO — Sticky: title + video left + stats right, video expands, rest fades ═══ -->
+<section class="vexpand" id="video">
+  <div class="vexpand-track" id="vexpandTrack">
+    <div class="vexpand-sticky" id="vexpandSticky">
+
+      <!-- Static background -->
+      <div class="vexpand-bg">
+        <img src="images/usine-camion.webp" alt="Usine Tiof" loading="lazy" decoding="async"/>
+        <div class="vexpand-bg-tint"></div>
+      </div>
+
+      <!-- Scene -->
+      <div class="vexpand-scene" data-comment-anchor="582b8d4cf5-div">
+
+        <!-- Top : meta + title + lead (fades on scroll) -->
+        <div class="vexpand-top">
+          <div class="sec-meta">
+            <span class="sec-tag">Tiof en action</span>
+          </div>
+          <h2 class="vexpand-h2">Découvrez notre <em>savoir-faire</em></h2>
+          <p class="vexpand-lead">Plongez dans les coulisses de notre usine — à la rencontre des équipes qui fabriquent chaque jour la qualité Tiof.</p>
+        </div>
+
+        <!-- Body : video left + stats right -->
+        <div class="vexpand-body" data-comment-anchor="73e6b129bb-div">
+
+          <div class="vexpand-frame">
+            <video id="tiofVideo" autoplay muted loop playsinline preload="metadata" poster="images/usine-camion.webp" data-comment-anchor="bbec05b6ca-video">
+              <source src="tiof_video.mp4" type="video/mp4"/>
+            </video>
+            <button class="vexpand-sound" id="vexpandSound" aria-label="Activer le son">
+              <svg class="icon-mute" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+              <svg class="icon-unmute" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.17v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+            </button>
+          </div>
+
+          <div class="vexpand-stats">
+            <div class="vstat"><div class="vstat-num" data-target="3" data-suffix="T">0<span class="unit">T</span></div><div class="vstat-label">Capacité de production journalière</div></div>
+            <div class="vstat"><div class="vstat-num" data-target="100" data-suffix="+">0<span class="unit">+</span></div><div class="vstat-label">Emplois directs créés au Cameroun</div></div>
+            <div class="vstat"><div class="vstat-num" data-target="5" data-suffix="">0</div><div class="vstat-label">Régions complètement couvertes</div></div>
+            <div class="vstat"><div class="vstat-num" data-target="80" data-suffix="%">0<span class="unit">%</span></div><div class="vstat-label">Production locale camerounaise</div></div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LOOKBOOK — Photo stack carousel ═══ -->
+<section class="lookbook" id="lookbook">
+  <div class="lb-stage" id="lbStage" data-comment-anchor="29bb30c84d-div">
+    <div class="lb-bigtitle reveal">
+      <span class="sec-meta">
+        <span class="sec-tag">Galerie &amp; Lookbook</span>
+      </span>
+      <h2 class="lb-h2">
+        <span class="lb-line">Tiof,</span>
+        <span class="lb-line lb-line-em"><em>la vie en couleurs.</em></span>
+      </h2>
+    </div>
+
+    <div class="lb-fan" id="lbFan" aria-label="Galerie photo" data-comment-anchor="6a4f678932-div">
+      <!-- Photos injected by JS -->
+    </div>
+
+    <p class="lb-hint" style="color: rgb(19, 18, 18);">Glissez les photos · défilement automatique</p>
+  </div>
+
+  <div class="lb-pool" hidden aria-hidden="true">
+    <img src="images/mouchoirs-tiof.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/panier-tiof.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/ambassadrice-couches.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/ambassadrice.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/couple-produits.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/tampons.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/equipe-rose.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/footballeur-tiof.webp" alt="" loading="lazy" decoding="async"/>
+    <img src="images/equipe-terrain.webp" alt="" loading="lazy" decoding="async"/>
+  </div>
+</section>
+
+<!-- ═══ PARTENAIRES & AVIS ═══ -->
+<section class="partners" id="distributeurs" data-comment-anchor="6603d915ae-section">
+  <div class="sec-head reveal" data-comment-anchor="033c66499f-div">
+    <div class="sec-meta">
+      <span class="sec-num"> —</span>
+      <span class="sec-tag pink">Partenaires &amp; Avis</span>
+    </div>
+    <h2>Ils nous font<br><em>confiance.</em></h2>
+    <p>Nos partenaires officiels et la parole de ceux qui utilisent Tiof au quotidien.</p>
+  </div>
+
+  <!-- Partenaires institutionnels -->
+  <div class="partners-instit reveal">
+    <div class="instit-card fecafoot">
+      <div class="instit-info">
+        <div class="instit-name">FECAFOOT</div>
+        <div class="instit-desc">Partenaire officiel de la Fédération Camerounaise de Football. Sur le terrain comme dans vos foyers.</div>
+      </div>
+    </div>
+    <div class="instit-card apme">
+      <div class="instit-img apme-img">
+        <img src="images/logo-apme.webp" alt="Logo APME" data-comment-anchor="eb51ec6434-img" loading="lazy" decoding="async"/>
+      </div>
+      <div class="instit-info">
+        <div class="instit-name">APME</div>
+        <div class="instit-desc">Agréé par l'Agence de Promotion des Petites et Moyennes Entreprises du Cameroun.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Avis clients en colonnes défilantes -->
+  <div class="testi-header reveal">
+    <div class="testi-badge">Avis clients</div>
+    <h3 class="testi-h3">Ce qu'en disent nos familles.</h3>
+    <p class="testi-sub">Plus de mille foyers camerounais utilisent Tiof au quotidien. Voici quelques retours.</p>
+  </div>
+
+  <div class="testi-grid reveal">
+    <div class="testi-col" data-speed="32">
+      <div class="testi-track">
+        <!-- Set A -->
+        <article class="testi-card">
+          <p class="testi-text">« Depuis qu'on est passées à Belle Tiof, on ne change plus. C'est doux, ça tient, et ça reste accessible. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#0D2F6E">A</span>
+            <div><div class="testi-name">Aïcha N.</div><div class="testi-role">Yaoundé</div></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <p class="testi-text">« Les couches Tiof, c'est devenu un réflexe. Bébé dort toute la nuit sans fuite. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#E83D7A">F</span>
+            <div><div class="testi-name">Fadimatou</div><div class="testi-role">Maman, Douala</div></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <p class="testi-text">« Enfin une marque camerounaise qui rivalise avec les meilleures. Je suis fier de la trouver dans nos rayons. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#00B0BA">J</span>
+            <div><div class="testi-name">Jean-Marc T.</div><div class="testi-role">Gérant, Bertoua</div></div>
+          </div>
+        </article>
+        <!-- Set B (duplicated for seamless loop, injected by JS) -->
+      </div>
+    </div>
+
+    <div class="testi-col testi-col-mid" data-speed="40">
+      <div class="testi-track">
+        <article class="testi-card">
+          <p class="testi-text">« Le papier hygiénique Premium est devenu indispensable à la maison. Doux comme du coton et résistant. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#E8A317">M</span>
+            <div><div class="testi-name">Marie-Claire</div><div class="testi-role">Yaoundé</div></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <p class="testi-text">« Les lingettes Aloe Vera sentent bon, ne piquent pas, et nettoient parfaitement. Mes enfants adorent. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#0D2F6E">N</span>
+            <div><div class="testi-name">Nadège K.</div><div class="testi-role">Maman de 3 enfants</div></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <p class="testi-text">« On vend du Tiof depuis le premier jour. Les clients reviennent, c'est le meilleur signe. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#E83D7A">P</span>
+            <div><div class="testi-name">Pauline M.</div><div class="testi-role">Commerçante, Batouri</div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="testi-col testi-col-late" data-speed="36">
+      <div class="testi-track">
+        <article class="testi-card">
+          <p class="testi-text">« Lady Pants m'a changé la vie pendant mes règles. Aucune gêne, aucune fuite, je peux travailler tranquille. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#00B0BA">L</span>
+            <div><div class="testi-name">Laure E.</div><div class="testi-role">Infirmière, Douala</div></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <p class="testi-text">« Tiof, c'est du sérieux. Qualité européenne, prix camerounais. On en redemande. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#E8A317">S</span>
+            <div><div class="testi-name">Samuel B.</div><div class="testi-role">Père de famille</div></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <p class="testi-text">« Voir une marque locale soutenir la FECAFOOT et investir dans le pays, c'est ça qui me donne envie d'acheter. »</p>
+          <div class="testi-author">
+            <span class="testi-avatar" style="background:#E83D7A">R</span>
+            <div><div class="testi-name">Rachel O.</div><div class="testi-role">Bafoussam</div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal from-left">
+      <div class="sec-meta" data-comment-anchor="d923d28d05-div">
+        <span class="sec-num"> —</span>
+        <span class="sec-tag pink">Contact</span>
+      </div>
+      <h2>Parlons de<br>votre <em>projet</em></h2>
+      <p>Vous êtes distributeur, revendeur, ou simplement un client fidèle ? Notre équipe est disponible pour répondre à toutes vos questions et vous accompagner.</p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-card-icon wa">💬</div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>+237 6 91 89 99 59</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon mail">✉</div>
+          <div>
+            <h4>Email</h4>
+            <p>contact@tiof.cm</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon loc">📍</div>
+          <div>
+            <h4>Localisation</h4>
+            <p>Yaoundé — Montée Anne Rouge</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap reveal from-right">
+      <h3>Envoyez-nous un message</h3>
+      <div id="contactFormContent">
+        <div class="crow">
+          <div class="form-group">
+            <label>Prénom</label>
+            <input class="cinput" type="text" placeholder="Votre prénom" id="c-prenom"/>
+          </div>
+          <div class="form-group">
+            <label>Nom</label>
+            <input class="cinput" type="text" placeholder="Votre nom" id="c-nom"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input class="cinput" type="email" placeholder="votre@email.com" id="c-email"/>
+        </div>
+        <div class="form-group">
+          <label>Objet</label>
+          <input class="cinput" type="text" placeholder="Sujet de votre message" id="c-objet"/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea class="cinput" placeholder="Décrivez votre demande..." id="c-message"></textarea>
+        </div>
+        <button class="cbtn" onclick="sendContactForm()">
+          Envoyer le message
+          <svg class="arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="contact-success" id="contactSuccess">
+        <div class="success-icon">🎉</div>
+        <h3>Presque terminé !</h3>
+        <p>WhatsApp va s'ouvrir avec votre message pré-rempli. Appuyez sur <strong>Envoyer</strong> pour nous le transmettre — nous vous répondrons rapidement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONCOURS (overlay) ═══ -->
+<div class="overlay concours-section" id="concoursOverlay">
+  <button class="overlay-close" onclick="closeConcours()" aria-label="Fermer">✕</button>
+
+  <div class="hero-concours">
+    <div class="hero-badge-concours">🏆 Jeu Concours Officiel Tiof</div>
+    <span class="trophy">🎁</span>
+    <h1>Tentez de gagner<br>de nombreux produits<br><em>TIOF</em></h1>
+
+    <div class="countdown" style="display:none" id="countdown">
+      <div class="count-box"><span class="count-n" id="days">--</span><span class="count-l">Jours</span></div>
+      <span class="count-sep">:</span>
+      <div class="count-box"><span class="count-n" id="hours">--</span><span class="count-l">Heures</span></div>
+      <span class="count-sep">:</span>
+      <div class="count-box"><span class="count-n" id="mins">--</span><span class="count-l">Minutes</span></div>
+      <span class="count-sep">:</span>
+      <div class="count-box"><span class="count-n" id="secs">--</span><span class="count-l">Secondes</span></div>
+    </div>
+
+    <p class="concours-empty">Pas de concours programmé pour le moment</p>
+    <p class="concours-hint">Restez connecté à nos réseaux sociaux pour ne rien manquer du prochain tirage !</p>
+  </div>
+
+  <section class="how-to" hidden>
+    <div class="sec-head reveal center">
+      <span class="sec-tag" style="color:var(--gold);">Comment jouer ?</span>
+      <h2>Participez en 3 étapes</h2>
+      <p>Rapide, gratuit et ouvert à tous !</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal delay-1">
+        <div class="step-num">01</div>
+        <span class="step-icon">📝</span>
+        <h3>Remplissez le formulaire</h3>
+        <p>Entrez vos informations et répondez à la question sur les produits Tiof.</p>
+        <div class="step-arrow">→</div>
+      </div>
+      <div class="step reveal delay-2">
+        <div class="step-num">02</div>
+        <span class="step-icon">📱</span>
+        <h3>Partagez sur WhatsApp</h3>
+        <p>Partagez le concours avec vos proches pour augmenter vos chances.</p>
+        <div class="step-arrow">→</div>
+      </div>
+      <div class="step reveal delay-3">
+        <div class="step-num">03</div>
+        <span class="step-icon">🎉</span>
+        <h3>Attendez les résultats</h3>
+        <p>Le tirage au sort aura lieu en direct sur nos réseaux sociaux.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="prizes" hidden>
+    <div class="sec-head reveal center">
+      <span class="sec-tag" style="color:var(--gold);">Les lots</span>
+      <h2>Ce que vous pouvez gagner</h2>
+      <p>Des lots exceptionnels pour nos participants chanceux.</p>
+    </div>
+    <div class="prizes-grid">
+      <div class="prize-card gold reveal delay-1">
+        <span class="prize-medal">🥇</span>
+        <div class="prize-rank">1er Prix</div>
+        <div class="prize-name">Panier Premium Tiof</div>
+        <div class="prize-desc">Un grand panier rempli de toute la gamme Tiof, papier, couches, serviettes, tampons et bien plus !</div>
+        <span class="prize-value">Valeur : 50 000 FCFA</span>
+      </div>
+      <div class="prize-card reveal delay-2">
+        <span class="prize-medal">🥈</span>
+        <div class="prize-rank">2ème Prix</div>
+        <div class="prize-name">Pack Famille Tiof</div>
+        <div class="prize-desc">Pack complet avec couches Jumbo, essuie-tout, papier hygiénique et mouchoirs.</div>
+        <span class="prize-value">Valeur : 25 000 FCFA</span>
+      </div>
+      <div class="prize-card reveal delay-3">
+        <span class="prize-medal">🥉</span>
+        <div class="prize-rank">3ème Prix</div>
+        <div class="prize-name">Kit Hygiène Tiof</div>
+        <div class="prize-desc">Sélection hygiène avec serviettes Belle Tiof, mouchoirs et tampons.</div>
+        <span class="prize-value">Valeur : 10 000 FCFA</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" id="participer" hidden>
+    <div class="sec-head reveal center">
+      <span class="sec-tag" style="color:var(--gold);">Formulaire</span>
+      <h2>Je participe !</h2>
+      <p>Remplissez le formulaire pour tenter votre chance.</p>
+    </div>
+    <div class="contest-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Prénom *</label>
+          <input class="form-input" type="text" placeholder="Votre prénom" id="prenom"/>
+        </div>
+        <div class="form-group">
+          <label>Nom *</label>
+          <input class="form-input" type="text" placeholder="Votre nom" id="nom"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Numéro WhatsApp *</label>
+        <input class="form-input" type="tel" placeholder="Ex : +237 6 91 89 99 59" id="tel"/>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input class="form-input" type="email" placeholder="votre@email.com" id="email"/>
+      </div>
+
+      <div class="question-box">
+        <p>🧠 Question du concours : Quel est le slogan officiel de la marque Tiof ?</p>
+        <div class="radio-group">
+          <label class="radio-opt"><input type="radio" name="question" value="a"/><span>a) « La propreté avant tout »</span></label>
+          <label class="radio-opt"><input type="radio" name="question" value="b"/><span>b) « Rien ne vous arrête ! »</span></label>
+          <label class="radio-opt"><input type="radio" name="question" value="c"/><span>c) « Qualité et fraîcheur »</span></label>
+        </div>
+      </div>
+
+      <p class="terms">En participant, vous acceptez le <a href="mentions-legales.html#concours" target="_blank" rel="noopener">règlement du concours</a> et consentez à recevoir des communications de Tiof. Participation gratuite, ouverte à tous les résidents du Cameroun.</p>
+      <button class="submit-btn" onclick="submitForm()">🎯 Valider ma participation</button>
+    </div>
+  </section>
+
+  <section class="reglement" hidden>
+    <div class="sec-head reveal center">
+      <span class="sec-tag" style="color:var(--gold);">Règlement</span>
+      <h2>Les règles du jeu</h2>
+    </div>
+    <div class="rules-grid">
+      <div class="rule"><div class="rule-icon">📅</div><div><h4>Durée du concours</h4><p>Le concours est ouvert pendant 30 jours. Le tirage au sort aura lieu à la clôture.</p></div></div>
+      <div class="rule"><div class="rule-icon">🌍</div><div><h4>Qui peut participer ?</h4><p>Toute personne résidant au Cameroun, âgée de 18 ans et plus, peut participer gratuitement.</p></div></div>
+      <div class="rule"><div class="rule-icon">🎲</div><div><h4>Tirage au sort</h4><p>Le gagnant sera désigné par tirage parmi les participants ayant répondu correctement.</p></div></div>
+      <div class="rule"><div class="rule-icon">📦</div><div><h4>Remise des lots</h4><p>Les lots seront remis en main propre ou livrés dans les 15 jours suivants.</p></div></div>
+      <div class="rule"><div class="rule-icon">🔒</div><div><h4>Données personnelles</h4><p>Vos données sont utilisées uniquement pour ce concours, jamais partagées.</p></div></div>
+      <div class="rule"><div class="rule-icon">📢</div><div><h4>Annonce des résultats</h4><p>Les gagnants seront annoncés sur les réseaux sociaux officiels Tiof.</p></div></div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="trophy-big">🎉</div>
+      <h2>Presque terminé !</h2>
+      <p>Merci <strong id="participantName"></strong> ! WhatsApp va s'ouvrir avec votre participation — appuyez sur <strong>Envoyer</strong> pour la valider. Bonne chance ! 🍀</p>
+      <button class="modal-btn" onclick="document.getElementById('modalOverlay').classList.remove('show')">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer-premium">
+  <div class="footer-giant" aria-hidden="true">TIOF</div>
+  <div class="footer-inner">
+    <div class="footer-col brand-col" data-comment-anchor="d697aa55b6-div">
+      <img src="images/logo.webp" alt="Logo TIOF" class="footer-logo"/>
+      <div class="footer-desc">Rien ne vous<br><span class="accent">arrête !</span></div>
+      <p class="brand-tagline">Le garant de l'hygiène et de la propreté. Une gamme complète, fabriquée au Cameroun, pour toutes les familles camerounaises.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54v-2.891h2.54V9.798c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562v1.875h2.773l-.443 2.891h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm5.882-10.556a1.44 1.44 0 100-2.881 1.44 1.44 0 000 2.881z"/></svg></a>
+        <a href="https://wa.me/237691899959" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <ul class="footer-contact-list">
+        <li><span class="f-icon">📍</span><span>Yaoundé — Montée Anne Rouge</span></li>
+        <li><span class="f-icon">📞</span><a href="tel:+237691899959">+237 6 91 89 99 59</a></li>
+        <li><span class="f-icon">✉</span><a href="mailto:contact@tiof.cm">contact@tiof.cm</a></li>
+        <li><span class="f-icon">💬</span><a href="https://wa.me/237691899959" target="_blank" rel="noopener">WhatsApp officiel</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>© 2025 TIOF · Tous droits réservés · Une marque THPI</div>
+    <div class="legal">
+      <a href="mentions-legales.html#mentions">Mentions légales</a>
+      <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a>
+      <a href="mentions-legales.html#cgu">CGU</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flottant -->
+<a class="wa-btn" href="https://wa.me/237691899959" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span class="wa-tooltip">Contactez-nous sur WhatsApp</span>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- Retour en haut -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut">
+  <svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5z"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+<script src="js/rouleau.js"></script>
+
 </body>
 </html>

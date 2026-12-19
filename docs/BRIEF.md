@@ -1,3 +1,14 @@
+# Brief TIOF : direction retenue
+
+**Décision du client (décembre 2026)** : garder le site d'origine tel quel, et y ajouter seulement :
+
+1. la deuxième vidéo générée (Kling), intégrée proprement et pilotée par le scroll ;
+2. les nouvelles photos produits en studio.
+
+La version immersive (monde 3D, film Seedance) n'a pas été retenue. Elle reste dans l'historique Git (commit `c2803c3`), avec le brief d'origine ci-dessous à titre d'archive.
+
+---
+
 # TIOF : brief de conception du site
 
 Interview réalisée dans la session du 19/12/2026. Les réponses du client sont citées telles quelles ;
